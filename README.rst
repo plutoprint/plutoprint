@@ -162,7 +162,7 @@ Quick example of using ``-pluto-qrcode(<string>[, <color>])`` to create QR codes
 
 Expected output:
 
-.. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/qrcard.png
+.. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/qrcard/qrcard.png
    :alt: QR card
 
 Generate Charts with Matplotlib
@@ -231,7 +231,7 @@ Generate Charts with Matplotlib
 
 Expected output:
 
-.. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/charts.png
+.. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/charts/charts.png
    :alt: Charts
 
 Samples
@@ -239,22 +239,22 @@ Samples
 
 .. list-table:: Invoices
 
-   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/invoice-1.png
+   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/invoices/invoice-1.png
           :alt: Invoice 1
-     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/invoice-2.png
+     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/invoices/invoice-2.png
           :alt: Invoice 2
-     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/invoice-3.png
+     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/invoices/invoice-3.png
           :alt: Invoice 3
 
 .. list-table:: Tickets
 
-   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/ticket-1.png
+   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/ticket-1.png
           :alt: Ticket 1
-     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/ticket-2.png
+     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/ticket-2.png
           :alt: Ticket 2
-   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/ticket-3.png
+   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/ticket-3.png
           :alt: Ticket 3
-     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/ticket-4.png
+     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/ticket-4.png
           :alt: Ticket 4
 
 Links & Resources
@@ -293,7 +293,7 @@ PlutoPrint is licensed under the `MIT License <https://github.com/plutoprint/plu
 .. |pypi| image:: https://img.shields.io/pypi/v/plutoprint
    :target: https://pypi.org/project/plutoprint
 .. |pyver| image:: https://img.shields.io/pypi/pyversions/plutoprint
-.. |invoices| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/invoices.png
+.. |invoices| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/invoices/invoices.png
    :alt: Invoices
-.. |tickets| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/images/tickets.jpg
+.. |tickets| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/tickets.jpg
    :alt: Tickets
