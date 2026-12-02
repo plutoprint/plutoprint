@@ -295,5 +295,5 @@ PlutoPrint is licensed under the `MIT License <https://github.com/plutoprint/plu
 .. |pyver| image:: https://img.shields.io/pypi/pyversions/plutoprint
 .. |invoices| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/invoices/invoices.png
    :alt: Invoices
-.. |tickets| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/tickets.jpg
+.. |tickets| image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/tickets.png
    :alt: Tickets
