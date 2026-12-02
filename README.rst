@@ -257,6 +257,13 @@ Samples
      - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/tickets/ticket-4.png
           :alt: Ticket 4
 
+.. list-table:: Newspapers
+
+   * - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/newspapers/newspaper-1.png
+          :alt: Newspaper 1
+     - .. image:: https://raw.githubusercontent.com/plutoprint/plutoprint-samples/main/newspapers/newspaper-2.png
+          :alt: Newspaper 2
+
 Links & Resources
 =================
 
